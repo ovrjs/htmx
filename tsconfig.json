@@ -1,0 +1,9 @@
+{
+	"extends": "@robino/tsconfig/bundler.json",
+	"compilerOptions": {
+		"jsx": "react-jsx",
+		"jsxImportSource": "ovr",
+		"paths": { "@": ["./src"], "@/*": ["./src/*"] }
+	},
+	"include": ["vite.config.ts", "prettier.config.js", "src"]
+}
